@@ -1,2 +1,5 @@
-# codeaibc-zareen0-pubg-free-fire
-pubg free fire by Zareen
+# pubg free fire
+
+Built by **Zareen** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/zareen0/pubg-free-fire/
